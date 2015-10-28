@@ -1,5 +1,3 @@
-# Video Analysis
-
 ### Output of the Program
 It will return a csv/JSON(will be decided ASAP) of the `RedX`, `GreenX`, and `BlueX` of each ROI. 
 
