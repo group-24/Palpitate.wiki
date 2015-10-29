@@ -1,3 +1,7 @@
-# Palpitate wiki
+# Palpitate Wiki
 
-* Video Analysis
+## Specifications
+
+* [Video Analysis](https://github.com/group-24/Palpitate/wiki/Video-Analysis)
+
+## Useful Resources
