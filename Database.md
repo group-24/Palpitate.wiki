@@ -1,3 +1,5 @@
+## Database Schema
+
 **data**(~~subjectID~~, ~~featureID~~, ~~batchID~~, featureValue) 
 
 **feature**(~~featureID~~, description)
@@ -11,5 +13,7 @@
 **data**(~~featureID~~) ==> **feature**(~~featureID~~)
 
 ---
+
+## ER Digram
 
 ![](http://i.imgur.com/rVYxH4H.png)
