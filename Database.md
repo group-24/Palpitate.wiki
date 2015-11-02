@@ -1,13 +1,15 @@
-data(~~subjectID~~, ~~featureID~~, ~~batchID~~, featureValue) 
+**data**(~~subjectID~~, ~~featureID~~, ~~batchID~~, featureValue) 
 
-feature(~~featureID~~, description)
+**feature**(~~featureID~~, description)
 
-batches(~~batchID~~, added, description)
+**batch**(~~batchID~~, added, description)
 
-(~~primary key~~)
+(~~primary key~~) means primary key
 
-data(batchID) ==> bacthe(batchID)
+**data**(~~batchID~~) ==> **batch**(~~batchID~~)
 
-data(featureID) ==> feature(featureID)
+**data**(~~featureID~~) ==> **feature**(~~featureID~~)
+
+---
 
 ![](http://i.imgur.com/rVYxH4H.png)
