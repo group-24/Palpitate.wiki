@@ -1,9 +1,5 @@
 ### Output of the Program
-It will return a csv/JSON(will be decided ASAP) of the `RedX`, `GreenX`, and `BlueX` of each ROI. 
-
-The values will be taken from the average of each ROI (e.g. the RedX of the right cheek is the average RedX of all of the pixels of the right cheek).
-
-It is still undecided whether there will be a measurement for each frame, or whether the the values should be averaged over the period of time (only one RedX etc.)
+It will return a CSV of the metrics described in the papers below. From that we can start reviewing which features are best for measuring heartrate.
 
 ## Pieces from Papers About to Detecting Color Change in People's Faces
 
@@ -126,3 +122,5 @@ by the subject movements, and also to reduce the size of the
 training data
 
 ---
+
+***More to come***
