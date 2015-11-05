@@ -1,4 +1,4 @@
-THIS IS NOW OBSOLETE. Just keepin git in for historic record
+THIS IS NOW OBSOLETE. Just keeping it in for historic record
 
 <del>
 ## Database Schema
