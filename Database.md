@@ -1,5 +1,7 @@
-## Database Schema
+THIS IS NOW OBSOLETE. Just keepin git in for historic record
 
+<del>
+## Database Schema
 **data**(~~subjectID~~, ~~featureID~~, ~~batchID~~, ~~timeslice~~, featureValue) 
 
 _Stores all the data_
@@ -37,3 +39,4 @@ Different datasets can also be represented with different batches. Or perhaps if
 ## ER Digram
 
 ![](http://i.imgur.com/rVYxH4H.png)
+</del>
