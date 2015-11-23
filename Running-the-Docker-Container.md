@@ -1,4 +1,4 @@
-## [1. Read the Docker install page](https://docs.docker.com/engine/installation/)
+## [Read the Docker install page](https://docs.docker.com/engine/installation/)
 You should install the docker toolbox.
 
 The first time you run the container, it will pull the image from docker hub, and will take a while to download it all.
